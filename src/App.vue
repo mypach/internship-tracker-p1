@@ -144,7 +144,6 @@ function exportCsv() {
   <div class="page">
     <header class="hero">
       <div class="hero-info">
-        <span class="tag">Vue 3 • Internship & Vocational Tracking</span>
         <h1>{{ systemName }}</h1>
         <p class="place">
           ผู้ฝึก: <strong>{{ traineeName }}</strong> | สถานประกอบการ: <strong>{{ workplace }}</strong>
